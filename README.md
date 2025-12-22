@@ -3,7 +3,7 @@ Harini Tamilarasan – Portfolio Website
 Welcome to my personal portfolio website built using HTML, CSS, and JavaScript!  
 This project showcases my resume, projects, internships, certifications, skills, and contact information in a modern and responsive design.
 
-Live Link: [Visit Portfolio](harinit.netlify.app)  
+Live Link: [Visit Portfolio](https://harinit.netlify.app/))  
 Resume: Available to download directly from the website.
 
 📌 About Me
